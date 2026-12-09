@@ -168,17 +168,17 @@
                         <span class="sidebar-text truncate">Shortcut Aplikasi</span>
                     </button>
                     
-                    <button onclick="switchTab('links2')" id="nav-links" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
+                    <button onclick="switchTab('keluhan')" id="nav-keluhan" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
                         <i class="fa-solid fa-cubes w-5 text-center shrink-0"></i>
                         <span class="sidebar-text truncate">TIM Keluhan Pelanggan</span>
                     </button>
                     
-                    <button onclick="switchTab('links')" id="nav-links" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
+                    <button onclick="switchTab('japel')" id="nav-japel" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
                         <i class="fa-solid fa-cubes w-5 text-center shrink-0"></i>
                         <span class="sidebar-text truncate">TIM Jasa Pelayanan</span>
                     </button>
                     
-                    <button onclick="switchTab('ckg')" id="nav-cuti" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
+                    <button onclick="switchTab('ckg')" id="nav-ckg" class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition-all">
                         <i class="fa-solid fa-calendar-minus w-5 text-center shrink-0"></i>
                         <span class="sidebar-text truncate">CKG</span>
                     </button>
@@ -1108,7 +1108,7 @@
         </main>
     </div>
     <!-- 9. TAB TIM Keluhan Pelanggan) -->
-                <section id="tab-links2" class="space-y-8 hidden">
+                <section id="tab-keluhan" class="space-y-8 hidden">
                         <div>
                         <h3 class="text-sm font-bold text-slate-800 mb-3 flex items-center gap-2">
                             <i class="fa-solid fa-star text-amber-500"></i> Aplikasi Untuk Mengakomodir Keluhan dan SKM
@@ -1529,7 +1529,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 return;
             }
 
-            const tabs = ['dashboard', 'pegawai', 'absensi', 'jadwal', 'kegiatan', 'cuti', 'links', 'aduan'];
+            const tabs = ['dashboard', 'pegawai', 'absensi', 'jadwal', 'kegiatan', 'cuti', 'links', 'aduan','ckg','keluhan','japel'];
             tabs.forEach(t => {
                 const sec = document.getElementById(`tab-${t}`);
                 const nav = document.getElementById(`nav-${t}`);
